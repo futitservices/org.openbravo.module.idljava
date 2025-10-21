@@ -1,0 +1,51 @@
+/**
+*   This file was generated automatically by the 'createModuleBuild' task.
+*   Created at: 2025-10-17T17:22:41.316907610Z.
+*
+*   WARNING: Do not put your credentials directly in this file.
+*
+*/
+
+group          = "org.openbravo"
+version        = "1.4.0"
+description    = "This module allows to create java only Initial Data Load processes "
+ext.artifact   = "module.idljava"
+ext.repository = "https://maven.pkg.github.com/futitservices/org.openbravo.module.idljava"
+
+configurations {
+    moduleDependencyContainer
+}
+
+publishing {
+    publications {
+        "org.openbravo.module.idljava"(MavenPublication) {
+            from components.java
+            groupId    = group
+            artifactId = artifact
+            version    = version
+        }
+    }
+    repositories {
+        maven {
+            url = "https://maven.pkg.github.com/futitservices/org.openbravo.module.idljava"
+        }
+    }
+}
+
+repositories {
+    mavenCentral()
+    maven {
+        url = "https://maven.pkg.github.com/futitservices/org.openbravo.module.idljava"
+    }
+    
+}
+
+/**
+* Declare Java dependencies using 'implementation'
+* Ex: implementation "com.sun.mail:javax.mail:1.6.2"
+*/
+dependencies {
+   implementation('com.etendoerp.platform:etendo-core:[22.1.0, 25.3.0)') 
+   implementation('org.openbravo:utility.opencsv:1.0.0')
+
+}
