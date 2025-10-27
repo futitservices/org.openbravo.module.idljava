@@ -7,7 +7,7 @@
 */
 
 group          = "org.openbravo"
-version        = "1.4.0"
+version        = "1.4.1"
 description    = "This module allows to create java only Initial Data Load processes "
 ext.artifact   = "module.idljava"
 ext.repository = "https://maven.pkg.github.com/futitservices/org.openbravo.module.idljava"
@@ -37,6 +37,9 @@ repositories {
     maven {
         url = "https://maven.pkg.github.com/futitservices/org.openbravo.module.idljava"
     }
+    maven {
+        url = "https://maven.pkg.github.com/futitservices/org.openbravo.utility.opencsv"
+    }
     
 }
 
@@ -45,7 +48,6 @@ repositories {
 * Ex: implementation "com.sun.mail:javax.mail:1.6.2"
 */
 dependencies {
-   implementation('com.etendoerp.platform:etendo-core:[22.1.0, 25.3.0)') 
-   implementation('org.openbravo:utility.opencsv:1.0.0')
+   implementation('org.openbravo:utility.opencsv:1.1.0')
 
 }
